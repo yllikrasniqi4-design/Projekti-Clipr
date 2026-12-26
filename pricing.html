@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare the Starter, Pro and Business plans.">
+  <title>Pricing | clipr</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="nav"><a class="brand" href="index.html" aria-label="Clipr home"><span class="logo"
+        aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">clipr<b>.</b></span></a>
+    <nav class="links" aria-label="Main"><a href="features.html">Features</a><a href="how-it-works.html">How it Works</a><a
+        href="studio.html">Studio</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a></nav>
+    <div class="nav-actions"><a class="signin-link" href="index.html#signin">Sign in</a><a class="btn"
+        href="index.html#signup">Start Free</a></div>
+  </header>
+
+  <main>
+    <section class="pricing-head">
+      <h1>Simple, transparent pricing.</h1>
+      <p>Choose the perfect plan to turn your videos into viral short-form content. Scale as you grow.</p>
+      <div class="billing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+        <label class="toggle">
+          <input type="checkbox" id="billingSwitch" aria-label="Bill annually">
+          <span class="slider"></span>
+        </label>
+        <span class="toggle-label" id="annualLabel">Annually <span class="save-badge">(Save 20%)</span></span>
+      </div>
+    </section>
+
+    <section class="plans">
+      <article class="plan">
+        <h2>Starter</h2>
+        <p class="price"><span data-monthly="$0" data-annual="$0">$0</span><small>/month</small></p>
+        <ul>
+          <li>5 clips per month</li>
+          <li>AI auto-reframing</li>
+          <li>Basic captions</li>
+          <li>720p exports</li>
+        </ul>
+        <button class="plan-btn" type="button">Start Free</button>
+      </article>
+
+      <article class="plan featured">
+        <h2>Pro</h2>
+        <p class="price"><span data-monthly="$24" data-annual="$19">$24</span><small>/month</small></p>
+        <ul>
+          <li>60 clips per month</li>
+          <li>AI auto-reframing</li>
+          <li>Animated captions</li>
+          <li>1080p exports</li>
+        </ul>
+        <button class="plan-btn" type="button">Choose Pro</button>
+      </article>
+
+      <article class="plan">
+        <h2>Business</h2>
+        <p class="price"><span data-monthly="$79" data-annual="$63">$79</span><small>/month</small></p>
+        <ul>
+          <li>Unlimited clips</li>
+          <li>Team workspace</li>
+          <li>Custom caption styles</li>
+          <li>4K exports</li>
+        </ul>
+        <button class="plan-btn" type="button">Choose Business</button>
+      </article>
+    </section>
+  <section class="compare"><h2>Compare plans</h2><div><table><thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col">Pro</th><th scope="col">Business</th></tr></thead><tbody><tr><th scope="row">Clips per month</th><td>5</td><td>60</td><td>Unlimited</td></tr><tr><th scope="row">Captions</th><td>Basic</td><td>Animated</td><td>Custom</td></tr><tr><th scope="row">Export quality</th><td>720p</td><td>1080p</td><td>4K</td></tr></tbody></table></div></section>
+</main>
+<footer class="foot"><p>© <span class="year">2026</span> clipr</p><nav aria-label="Footer"><a href="features.html">Features</a> <a href="pricing.html">Pricing</a> <a href="faq.html">FAQ</a></nav></footer>
+</body>
+
+</html>

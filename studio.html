@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Upload a video and create short clips.">
+  <title>Studio | clipr</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header class="nav"><a class="brand" href="index.html" aria-label="Clipr home"><span class="logo"
+                aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">clipr<b>.</b></span></a>
+        <nav class="links" aria-label="Main"><a href="features.html">Features</a><a href="how-it-works.html">How it
+                Works</a><a href="studio.html">Studio</a><a href="pricing.html">Pricing</a><a
+                href="faq.html">FAQ</a></nav>
+        <div class="nav-actions"><a class="signin-link" href="index.html#signin">Sign in</a><a class="btn"
+                href="index.html#signup">Start Free</a></div>
+    </header>
+    <main class="studio">
+        <div class="intro">
+            <div>
+                <h1>One long video, <em>many shorts.</em></h1>
+                <p class="dim">Upload a video, pick an agent and create your clips.</p>
+                <video class="intro-video" src="intro.mp4" autoplay muted loop playsinline controls
+                    aria-label="Animation: upload a video, find highlights, resize, get short clips"></video>
+            </div>
+            <label class="card drop" id="drop"><b id="fileName">☁ Upload your video</b><span class="dim">Drag and drop
+                    or click</span><input type="file" id="file" accept="video/*" hidden></label>
+        </div>
+        <div class="seg" data-key="agent"><button type="button" data-v="auto">🪄 Auto Clip</button><button type="button"
+                data-v="explain">📖 Explainer</button><button type="button" data-v="social">🔗 Social</button><button
+                type="button" data-v="shorts">⚡ Shorts</button></div>
+        <div>
+            
+            <div class="card">
+                <p>Style</p>
+                <div class="seg" data-key="style"><button type="button" data-v="Engaging">Engaging</button><button
+                        type="button" data-v="Educational">Educational</button><button type="button"
+                        data-v="Professional">Professional</button></div>
+                <p>Format</p>
+                <div class="seg" data-key="ratio"><button type="button" data-v="9/16">9:16</button><button type="button"
+                        data-v="16/9">16:9</button><button type="button" data-v="1/1">1:1</button></div>
+                <p>Clip length</p>
+                <div class="seg" data-key="length"><button type="button" data-v="15">15s</button><button type="button"
+                        data-v="32">32s</button><button type="button" data-v="60">60s</button></div>
+                <p>Clips: <b id="countOut"></b></p><input type="range" id="count" min="1" value="5">
+                <p>Caption</p><input type="text" id="caption" maxlength="40" placeholder="Wait for it...">
+            </div>
+        </div>
+        <div class="card">
+            <div class="stages" id="stages"><span>Analyzing</span><span>Finding
+                    highlights</span><span>Generating</span><span>Done</span></div>
+            <progress id="bar" max="100" value="0"></progress>
+            <div class="row"><output id="status">Upload a video to start.</output><span><button type="button"
+                        class="ghost2" id="cancel">Cancel</button> <button type="button" class="btn" id="create">✨
+                        Create Clips</button></span></div>
+        </div>
+    </main>
+    <dialog class="result" id="result"><button type="button" class="close" id="close" aria-label="Close">×</button>
+        <div id="confetti" aria-hidden="true"></div>
+        <div class="rx">
+            <div class="rx-left">
+                <div class="tick" aria-hidden="true">✓</div>
+                <h2>Your Clips Are <em>Ready!</em></h2>
+                <p>Your video has been <b>successfully processed.</b><br>Here’s what you can do next:</p>
+                <div class="screen2" id="stage"><video id="player" playsinline></video><span id="overlay"></span><span
+                        class="badge2" id="dur"></span><button type="button" id="big" aria-label="Play">▶</button>
+                    <div class="ctl"><button type="button" id="play" aria-label="Play or pause">▶</button><span
+                            id="time"></span><input type="range" id="seek" min="0" step="0.1" value="0"
+                            aria-label="Seek"><button type="button" id="mute" aria-label="Mute">🔊</button><button
+                            type="button" id="full" aria-label="Fullscreen">⛶</button></div>
+                </div>
+                <div class="seg" id="clips"></div>
+                <div class="acts"><button type="button" class="ghost2" id="all">⤓ Download All</button><button
+                        type="button" class="ghost2" id="download">⤓ This clip</button><button type="button"
+                        class="ghost2" id="copy">🔗 Copy Link</button></div>
+                <p id="dlMsg" role="status"></p>
+            </div>
+            <div class="rx-right">
+                <h3>🚀 Post to Platforms</h3>
+                <p>Share your clip directly from Clipr to your favorite platforms.</p>
+                <div class="pf"><span class="ic youtube"><img
+                            src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/youtube.svg"
+                            alt=""></span><span class="nm">YouTube<small>Publish to your channel</small></span><input
+                        type="checkbox" value="YouTube" aria-label="YouTube" checked><a
+                        href="https://studio.youtube.com" target="_blank" rel="noopener" aria-label="Open YouTube">↗</a>
+                </div>
+                <div class="pf"><span class="ic tiktok"><img
+                            src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tiktok.svg" alt=""></span><span
+                        class="nm">TikTok<small>Post your clip</small></span><input type="checkbox" value="TikTok"
+                        aria-label="TikTok" checked><a href="https://www.tiktok.com/upload" target="_blank"
+                        rel="noopener" aria-label="Open TikTok">↗</a></div>
+                <div class="pf"><span class="ic instagram"><img
+                            src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/instagram.svg"
+                            alt=""></span><span class="nm">Instagram Reels<small>Share as a Reel</small></span><input
+                        type="checkbox" value="Instagram Reels" aria-label="Instagram Reels"><a
+                        href="https://www.instagram.com" target="_blank" rel="noopener"
+                        aria-label="Open Instagram Reels">↗</a></div>
+                <div class="pf"><span class="ic x"><img
+                            src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/x.svg" alt=""></span><span
+                        class="nm">X (Twitter)<small>Post to X</small></span><input type="checkbox" value="X (Twitter)"
+                        aria-label="X (Twitter)"><a href="https://x.com/compose/post" target="_blank" rel="noopener"
+                        aria-label="Open X (Twitter)">↗</a></div>
+                <p class="sch">📅 <b>Schedule Post</b> (Optional) <mark>New</mark></p><input type="datetime-local"
+                    id="when">
+                <div class="acts"><button type="button" class="go2" id="post">➤ Post Now</button><button type="button"
+                        class="ghost2" id="later">Maybe Later</button></div>
+                <p id="postMsg" role="status"></p>
+            </div>
+        </div>
+    </dialog>
+<footer class="foot"><p>© <span class="year">2026</span> clipr</p><nav aria-label="Footer"><a href="features.html">Features</a> <a href="pricing.html">Pricing</a> <a href="faq.html">FAQ</a></nav></footer>
+</body>
+
+</html>
