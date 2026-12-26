@@ -1,165 +1,208 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How It Works | ClipGenius</title>
-  <meta name="description" content="Discover how ClipGenius transforms long videos into viral vertical clips in 3 simple AI-powered steps." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-  <script src="h-i-w.js" defer></script>
-  <link rel="stylesheet" href="h-i-w.css" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clip Genius</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      color: #fff;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #0b0e20;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 12px 54px;
+      border-bottom: 1px solid #1e2340;
+      min-height: 68px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .logo i {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: linear-gradient(125deg, #ff6a13 50%, #6a5cff 50%);
+      display: inline-block;
+    }
+
+    .logo b {
+      color: #ff6a13;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #e2e5f3;
+      flex-wrap: wrap;
+    }
+
+    nav a:hover {
+      color: #ff6a13;
+    }
+
+    .auth {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .start {
+      background: #ff6a13;
+      border-radius: 7px;
+      padding: 10px 18px;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #fff;
+    }
+
+    .start:hover {
+      opacity: 0.92;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1320px;
+      margin: auto;
+      padding: 76px 54px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 7px 16px;
+      border: 1px solid #30365a;
+      border-radius: 30px;
+      background: #151a33;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #e8eaf6;
+    }
+
+    h1 {
+      font-size: clamp(36px, 4.2vw, 56px);
+      line-height: 1.12;
+      font-weight: 800;
+      margin: 26px 0 18px;
+    }
+
+    h1 span {
+      color: #ff6a13;
+    }
+
+    .desc {
+      color: #a9aec9;
+      line-height: 1.65;
+      font-size: 15px;
+      max-width: 500px;
+    }
+
+    .cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .cta a {
+      padding: 14px 22px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid #30365a;
+      background: #151a33;
+      color: #fff;
+    }
+
+    .cta a:first-child {
+      background: #ff6a13;
+      border-color: #ff6a13;
+    }
+
+    .preview-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid #262b47;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 960px) {
+      header {
+        padding: 14px 20px;
+      }
+      main {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+      }
+    }
+  </style>
 </head>
-<body >
-  <!-- Header & Nav (identik me style.css tuaj) -->
-  <header class="nav">
-    <a href="index.html" class="brand" aria-label="ClipGenius Home">
-      <span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span class="wordmark">Clip<b>Genius</b></span>
-    </a>
+<body>
 
-    <nav class="links" aria-label="Primary Navigation">
-      <a href="index.html">Home</a>
-      <a href="h-i-w.html" class="active-link" aria-current="page">How it works</a>
-      <a href="features.html">Features</a>
-      <a href="pricing.html">Pricing</a>
-      <a href="contact.html">Contact</a>
+  <header>
+    <a class="logo" href="#"><i></i><span>Clip <b>Genius</b></span></a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
     </nav>
-
-    <div class="nav-actions">
-      <a href="index.html#signin" class="signin-link">Sign in</a>
-      <a href="index.html#signup" class="btn">Get Started</a>
+    <div class="auth">
+      <a href="#signin">Sign in</a>
+      <a class="start" href="#start">Get Started Free →</a>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hiw-hero">
-      <span class="badge">Simple 3-Step Workflow</span>
-      <h1>From long video to <span>viral clips</span> in minutes</h1>
-      <p class="lead">
-        Upload your podcast, interview, or stream. ClipGenius finds the best hooks,
-        reframes the speaker to 9:16, and adds animated captions automatically.
-      </p>
-      <div class="cta hiw-cta">
-        <a href="#steps" class="btn lg">See How It Works</a>
-        <a href="#try-workflow" class="btn lg ghost">Try Demo Form</a>
+    <section>
+      <span class="badge">✨ Powered by AI — Transform Video in Seconds</span>
+      <h1>From long video to<br><span>viral clips</span> in minutes</h1>
+      <p class="desc">Upload your podcast, interview, or stream. ClipGenius AI automatically extracts the best hooks, reframes speakers to 9:16, adds animated captions, and schedules to TikTok, Reels, &amp; Shorts.</p>
+
+      <div class="cta">
+        <a href="#how">▶ See How It Works</a>
+        <a href="#start">Try for Free (No Credit Card)</a>
       </div>
     </section>
 
-    <!-- Hapat interaktivë (JS filter + map + reduce) -->
-    <section id="steps" class="hiw-section">
-      <header class="hiw-heading">
-        <h2 class="txt-how">How ClipGenius Works</h2>
-        <p class="muted-sub">Filter the workflow by stage to see what happens under the hood.</p>
-      </header>
-
-      <div class="hiw-filters" role="group" aria-label="Filter workflow steps">
-        <button type="button" class="hiw-filter-btn is-active" data-filter="all">All Steps</button>
-        <button type="button" class="hiw-filter-btn" data-filter="input">1. Input</button>
-        <button type="button" class="hiw-filter-btn" data-filter="ai">2. AI Engine</button>
-        <button type="button" class="hiw-filter-btn" data-filter="export">3. Export</button>
-      </div>
-
-      <div id="hiw-grid" class="hiw-grid" aria-live="polite">
-        <!-- Gjenerohet dinamikisht nga h-i-w.js -->
-      </div>
-
-      <p id="hiw-summary" class="hiw-summary"></p>
-    </section>
-
-    <!-- Tabelë krahasuese (kërkesë HTML) -->
-    <section class="hiw-section">
-      <header class="hiw-heading">
-        <h2 class="txt-how">Manual Editing vs. ClipGenius</h2>
-        <p class="muted-sub">Average time required for a 60-minute video.</p>
-      </header>
-
-      <div class="hiw-table-wrap">
-        <table class="hiw-table">
-          <thead>
-            <tr>
-              <th scope="col">Task</th>
-              <th scope="col">Manual</th>
-              <th scope="col">ClipGenius AI</th>
-              <th scope="col">Time Saved</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Detecting viral highlights</td>
-              <td>90 min</td>
-              <td>2 min</td>
-              <td class="hiw-accent">97%</td>
-            </tr>
-            <tr>
-              <td>Reframing to 9:16 vertical</td>
-              <td>45 min</td>
-              <td>1 min</td>
-              <td class="hiw-accent">98%</td>
-            </tr>
-            <tr>
-              <td>Animated captions &amp; styling</td>
-              <td>60 min</td>
-              <td>2 min</td>
-              <td class="hiw-accent">96%</td>
-            </tr>
-            <tr>
-              <td>Exporting for TikTok / Reels / Shorts</td>
-              <td>25 min</td>
-              <td>1 min</td>
-              <td class="hiw-accent">96%</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- Formë interaktive me validim (përdor .field, label.l, .go nga style.css juaj) -->
-    <section id="try-workflow" class="hiw-section">
-      <div class="hiw-form-card">
-        <header class="hiw-heading">
-          <h2 class="txt-how">Test It With Your Video</h2>
-          <p class="muted-sub">Paste a link and get a sample AI clip breakdown via email.</p>
-        </header>
-
-        <form id="hiw-form" novalidate>
-          <div class="field">
-            <label class="l" for="hiw-name">Full Name</label>
-            <input type="text" id="hiw-name" name="name" placeholder="e.g. Arta Krasniqi" required />
-            <p class="msg" id="err-name"></p>
-          </div>
-
-          <div class="field">
-            <label class="l" for="hiw-email">Email Address</label>
-            <input type="email" id="hiw-email" name="email" placeholder="arta@example.com" required />
-            <p class="msg" id="err-email"></p>
-          </div>
-
-          <div class="field">
-            <label class="l" for="hiw-url">Video URL</label>
-            <input type="text" id="hiw-url" name="url" placeholder="https://www.youtube.com/watch?v=..." required />
-            <p class="msg" id="err-url"></p>
-          </div>
-
-          <button type="submit" class="go">Generate Sample Workflow</button>
-          <p id="hiw-feedback" class="hiw-feedback" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
+    <div class="preview-wrap">
+      <img src="/studio.webp" alt="">
+    </div>
   </main>
 
-  <footer class="hiw-footer">
-    <p>&copy; <span id="hiw-year"></span> Clip<b>Genius</b>. All rights reserved.</p>
-    <p id="hiw-date" class="muted-sub"></p>
-  </footer>
-  <script>
-    
-  </script>
- 
 </body>
 </html>
