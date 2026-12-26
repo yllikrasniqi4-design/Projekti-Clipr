@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See how clipr turns a long video into short clips, step by step.">
+  <title>How it Works | clipr</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <link rel="stylesheet" href="hiw.css">
+  <script src="app.js" defer></script>
+  <script src="hiw.js" defer></script>
+</head>
+
+<body>
+  <header class="nav"><a class="brand" href="index.html" aria-label="Clipr home"><span class="logo"
+        aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">clipr<b>.</b></span></a>
+    <nav class="links" aria-label="Main"><a href="features.html">Features</a><a href="how-it-works.html">How it Works</a><a
+        href="studio.html">Studio</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a></nav>
+    <div class="nav-actions"><a class="signin-link" href="index.html#signin">Sign in</a><a class="btn"
+        href="index.html#signup">Start Free</a></div>
+  </header>
+
+  <main class="hiw">
+<section class="hiw-hero">
+<div><span class="fx-pill">✨ From one video to many clips</span>
+<h1>From long video to <em>viral clips</em> in minutes</h1>
+<p>Upload your podcast, interview or stream. clipr shows how to pick moments, reframe to 9:16, add captions and share to TikTok, Reels and Shorts.</p>
+<a class="btn lg" href="#steps">▶ See How It Works</a> <a class="btn lg ghost" href="studio.html">Try for Free</a></div>
+<img src="preview.png" alt="Clipr window showing a finished clip and options to post it">
+</section>
+<section id="steps"><h2>Four steps</h2>
+<div class="hiw-filters"><button type="button" class="hiw-filter-btn is-active" data-filter="all">All</button><button type="button" class="hiw-filter-btn" data-filter="input">Input</button><button type="button" class="hiw-filter-btn" data-filter="ai">AI</button><button type="button" class="hiw-filter-btn" data-filter="export">Export</button></div>
+<div id="hiw-grid"></div><p id="hiw-summary" role="status"></p></section>
+<section class="hiw-demo"><h2>Request a sample plan</h2>
+<form id="hiw-form" novalidate><label for="hiw-name">Name</label><input type="text" id="hiw-name" aria-describedby="err-name"><small class="hiw-error" id="err-name"></small><label for="hiw-email">Email</label><input type="email" id="hiw-email" aria-describedby="err-email"><small class="hiw-error" id="err-email"></small><label for="hiw-url">Video link</label><input type="url" id="hiw-url" aria-describedby="err-url"><small class="hiw-error" id="err-url"></small>
+<button class="btn lg" type="submit">Analyze link</button>
+<p class="hiw-feedback" id="hiw-feedback" role="status"></p></form></section>
+</main>
+<footer class="foot"><p id="hiw-date"></p><p>© <span class="year" id="hiw-year">2026</span> clipr</p><nav aria-label="Footer"><a href="features.html">Features</a> <a href="pricing.html">Pricing</a> <a href="faq.html">FAQ</a></nav></footer>
+</body>
+
+</html>

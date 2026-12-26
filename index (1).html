@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Upload one long video and get short clips ready to post.">
+  <title>clipr | Upload once, get 10 clips</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <span class="state" id="signin"></span>
+  <span class="state" id="signup"></span>
+
+  <header class="nav"><a class="brand" href="index.html" aria-label="Clipr home"><span class="logo"
+        aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">clipr<b>.</b></span></a>
+    <nav class="links" aria-label="Main"><a href="features.html">Features</a><a href="how-it-works.html">How it Works</a><a
+        href="studio.html">Studio</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a></nav>
+    <div class="nav-actions"><a class="signin-link" href="index.html#signin">Sign in</a><a class="btn"
+        href="index.html#signup">Start Free</a></div>
+  </header>
+
+  <main class="hero">
+    <section>
+      <span class="badge">Our recommendation Jan 2026</span>
+      <h1>Upload Once.<br>Get <span>10 Clips</span><br>Instantly.</h1>
+      <p class="lead">Detects your best moments, auto-reframes to vertical, and exports publish-ready shorts, no
+        scrubbing required.</p>
+      <div class="cta">
+        <a class="btn lg" href="#signup">Upload a Video</a>
+        <a class="btn lg ghost" href="#how">Watch Demo</a>
+      </div>
+    </section>
+
+    <div class="visual" aria-hidden="true">
+      <div class="pill a">10 clips ready</div>
+      <div class="laptop">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="screen">
+          <div class="video">
+            <div class="frame"></div>
+          </div>
+          <div class="moments">
+            <span>Key Insight Moment</span>
+            <span>Storytelling Peak</span>
+            <span>Viral Hook Detected</span>
+          </div>
+        </div>
+        <div class="timeline"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="base"></div>
+      <div class="pill b">Animated captions</div>
+      <div class="phone one">
+        <div class="head"></div>
+        <div class="body"></div>
+        <div class="cap">This is the<b>Moment</b></div>
+        <div class="bar"><i style="width:45%"></i></div>
+      </div>
+      <div class="phone two">
+        <div class="head"></div>
+        <div class="body"></div>
+        <div class="cap">The hook<b>Detected</b></div>
+        <div class="bar"><i style="width:70%"></i></div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Sign in or create account">
+    <a class="backdrop" href="#" aria-label="Close"></a>
+
+    <div class="dialog">
+      <a class="close" href="#" aria-label="Close window">&times;</a>
+
+      <div class="logo-row">
+        <span class="logo" aria-hidden="true"
+          style="transform:scale(.7); transform-origin:left center; margin-right:-10px"><i></i><i></i><i></i></span>
+        <span>clipr<b>.</b></span>
+      </div>
+
+      <div class="mode-in">
+        <h2>Welcome back.</h2>
+        <p class="sub">Sign in to pick up where you left off and export your next batch of clips.</p>
+      </div>
+      <div class="mode-up">
+        <h2>Create your <em>account.</em></h2>
+        <p class="sub">Upload one long video and get ten publish-ready clips. Free to start, no card needed.</p>
+      </div>
+
+      <div class="tabs">
+        <a href="#signin">Sign in</a>
+        <a href="#signup">Create account</a>
+      </div>
+
+      <button class="social" type="button">
+        <span class="g" aria-hidden="true">G</span>
+        Continue with Google
+      </button>
+      <div class="or">or use your email</div>
+
+
+      <form class="mode-in" action="#" method="post">
+        <div class="field">
+          <label class="l" for="in-email">Email</label>
+          <input type="email" id="in-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <p class="msg">Enter a valid email, like you@example.com.</p>
+        </div>
+        <div class="field">
+          <div class="row">
+            <label class="l" for="in-pass">Password</label>
+            <a href="#forgot">Forgot password?</a>
+          </div>
+          <input type="password" id="in-pass" name="password" autocomplete="current-password"
+            placeholder="Your password" required>
+          <p class="msg">Enter your password.</p>
+        </div>
+        <button class="go" type="submit">Sign in</button>
+      </form>
+
+
+      <form class="mode-up" action="#" method="post">
+        <div class="field">
+          <label class="l" for="up-name">Full name</label>
+          <input type="text" id="up-name" name="name" autocomplete="name" placeholder="Alex Morgan" minlength="2"
+            required>
+          <p class="msg">Enter your full name.</p>
+        </div>
+        <div class="field">
+          <label class="l" for="up-email">Email</label>
+          <input type="email" id="up-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <p class="msg">Enter a valid email, like you@example.com.</p>
+        </div>
+        <div class="field">
+          <label class="l" for="up-pass">Password</label>
+          <input type="password" id="up-pass" name="password" autocomplete="new-password"
+            placeholder="At least 8 characters" minlength="8" required>
+          <p class="msg">Use at least 8 characters.</p>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="terms" required>
+          <span>I agree to the <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a>.</span>
+        </label>
+        <button class="go" type="submit">Create account</button>
+      </form>
+
+      <p class="switch mode-in">New to Clipr? <a href="#signup">Create an account</a></p>
+      <p class="switch mode-up">Already have an account? <a href="#signin">Sign in</a></p>
+    </div>
+  </div>
+
+
+    
+
+   
+ 
+
+<footer class="foot"><p>© <span class="year">2026</span> clipr</p><nav aria-label="Footer"><a href="features.html">Features</a> <a href="pricing.html">Pricing</a> <a href="faq.html">FAQ</a></nav></footer>
+</body>
+
+</html>
