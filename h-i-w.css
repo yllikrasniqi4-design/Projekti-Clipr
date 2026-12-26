@@ -1,4 +1,4 @@
-/* Variabla & Reset bazik */
+
 :root {
   --bg: #0f172a;
   --surface: #1e293b;
@@ -29,7 +29,7 @@ body {
   margin-inline: auto;
 }
 
-/* Header & Flexbox Navigation */
+
 .site-header {
   position: sticky;
   top: 0;
@@ -87,7 +87,7 @@ body {
   cursor: pointer;
 }
 
-/* Hero Section (CSS Grid) */
+
 .hiw-hero {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -130,13 +130,13 @@ h1 {
   animation: floatHero 4s ease-in-out infinite;
 }
 
-/* Keyframe Animation */
+
 @keyframes floatHero {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
 
-/* Buttons */
+
 .btn {
   display: inline-block;
   padding: 0.75rem 1.35rem;
@@ -174,7 +174,7 @@ h1 {
   width: 100%;
 }
 
-/* Workflow Steps Grid */
+
 .workflow-section,
 .comparison-section,
 .demo-section {
@@ -260,7 +260,7 @@ h1 {
   font-weight: 600;
 }
 
-/* Comparison Table */
+
 .table-wrapper {
   overflow-x: auto;
 }
@@ -288,7 +288,7 @@ h1 {
   background: rgba(99, 102, 241, 0.22);
 }
 
-/* Demo Form */
+
 .demo-card {
   max-width: 600px;
   margin: 0 auto;
@@ -340,7 +340,7 @@ h1 {
 .form-feedback.success { color: var(--success); }
 .form-feedback.error { color: var(--danger); }
 
-/* Footer */
+
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding: 2rem 0;
@@ -358,7 +358,6 @@ h1 {
   font-size: 0.88rem;
 }
 
-/* Responsivitet (Tablet & Mobile) */
 @media (max-width: 820px) {
   .hiw-hero {
     grid-template-columns: 1fr;
